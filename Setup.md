@@ -1,1 +1,1 @@
-# [Go to Quick Guide](url)
+# [Go to Quick Guide](https://github.com/edfapay/edfa-pg-ios-sdk-pod/wiki/Quick-Guide)
