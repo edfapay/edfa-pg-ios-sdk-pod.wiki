@@ -2,7 +2,7 @@ EdfaPg is a payment gateway. Thanks to our 15+ years of experience in the paymen
 
 <p align="center">
   <a href="https://edfapay.com">
-      <img src="/media/header.png" alt="EdfaPg" width="400px"/>
+      <img src="https://github.com/edfapay/edfa-pg-ios-sdk-sample/blob/main/media/header.png" alt="EdfaPg" width="400px"/>
   </a>
 </p>
 
