@@ -1,7 +1,3 @@
-[View SDK Wiki](https://github.com/edfapay/edfa-pg-ios-sdk-pod/wiki) | [Report new issue](https://github.com/edfapay/edfa-pg-ios-sdk-pod/issues/new)
-
-# EdfaPg iOS SDK
-
 EdfaPg is a payment gateway. Thanks to our 15+ years of experience in the payment industry, we’ve developed a state-of-the-art white-label payment system that ensures smooth and uninterrupted payment flow for merchants across industries.
 
 <p align="center">
